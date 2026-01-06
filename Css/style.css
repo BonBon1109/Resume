@@ -1,0 +1,197 @@
+* { 
+    padding: 0; 
+    margin: 0; 
+    box-sizing: border-box; 
+}
+:root { 
+    --primary-color: #248ce7; 
+    --text-color: #f3ed33; 
+}
+html{ 
+    font-size: 15px; 
+}
+body { 
+    margin: 0; 
+    padding: 0; 
+    background: linear-gradient(135deg, #1e3c72, #2a5298); 
+    font-family: Arial, Helvetica, sans-serif; 
+}
+.profile_profileImg .Bonpic { 
+    border-radius: 50%; 
+    width: 290px; 
+    height: 290px; 
+    max-width: 100%; 
+}
+/*common styles*/ 
+img{ 
+    width: 100%; 
+}
+a{ 
+    text-decoration: none; 
+    color: white; 
+}
+.description{ 
+    margin-top: 1rem; 
+    font-size: 1.4rem; 
+    font-weight: 400; 
+    color: var(--text-color); 
+}
+.title { 
+    color: var(--primary-color); 
+    font-weight: 700; 
+    font-size: 2rem; 
+    text-transform: uppercase; 
+}
+.item_preTitle { 
+    fornt-size: 1.4rem; 
+    color: var(--primary-color); 
+    font-weight: 300; 
+}
+.item_title{ 
+    font-size: 1.6rem; 
+    color: white; 
+    font-weight: 500;
+     margin: 0.8rem 0; 
+    }
+.item_subTitle{ 
+    font-size: 1.4rem; 
+    color: var(--text-color); 
+    font-weight: 400; 
+}
+/*layout*/ 
+.container { 
+    max-width: 1000px; 
+    margin: 80px auto; 
+    background: #031229; 
+    padding: 40px; 
+    border-radius: 15px; 
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25); 
+}
+@media only screen and (max-width: 768px){ 
+    .container{ 
+        width: 100%; 
+        grid-template-columns: 1fr; 
+        padding: 3rem; gap: 7rem; 
+    } 
+}
+.profile{
+     grid-column: 1 / -1; 
+     margin-bottom: 2rem; 
+}
+.group-1{ 
+    display: flex; 
+    gap: 5rem; 
+    flex-direction: column; 
+}
+/*profile*/ 
+.profile_container { 
+    display: flex; 
+    align-items: center; 
+    gap: 30px; 
+}
+.profile_profileImg img { 
+    width: 180px; 
+    height: 180px; 
+    object-fit: cover; 
+    border-radius: 50%; 
+    border: 4px solid #2a5298; 
+}
+.profile_name_firstName { 
+    font-weight: 300;
+    color: #2a5298; 
+}
+.profile_name_lastName { 
+    font-weight: 300; 
+    color: #2a5298; 
+}
+.profile_title { 
+    margin: 5px 0; 
+    color: #f3ed33; 
+    font-size: 18px; 
+}
+.profile a { 
+    display: inline-block;
+     margin-top: 10px; 
+     color: #2a5298; 
+     text-decoration: none; 
+     font-weight: bold; 
+}
+.profile a:hover { 
+        text-decoration: underline; 
+}
+@media only screen and (max-width: 768px){ 
+    .profile_content{ 
+        flex-direction: column; 
+    } 
+}
+.skill_list { 
+    margin-top: 1rem; 
+    margin-left: 2rem; 
+    line-height: 2; 
+}
+.about_me{ 
+    margin-top: 2rem; 
+    font-size: 1.3rem; 
+    font-weight: 700; 
+}
+.edu_item { 
+    margin-top: 2rem; 
+}
+img { 
+    border-radius: 50%; 
+    width: 300px; 
+}
+hr { 
+    /*background-color: white;*/ 
+    border-style: dotted none none; 
+    /*height: 2px; */ width: 100%; 
+}
+header { 
+    width: 100%; 
+    background: #0b5fe5; 
+    padding: 10px 0; 
+    position: sticky; 
+    top: 0; z-index: 100; 
+}
+.navbar { 
+    width: 90%; 
+    margin: auto;
+     display: flex;
+      justify-content: space-between;
+       align-items: center;
+        color: white; 
+}
+.logo { 
+    font-size: 20px;
+     font-weight: 600;
+}
+.nav-links { 
+    list-style: none; 
+    display: flex; 
+    gap: 25px; 
+}
+.nav-links li a { 
+    color: white; 
+    text-decoration: none;
+     font-size: 15px; 
+     font-weight: 500; 
+     transition: 0.3s ease;
+}
+.nav-links li a:hover {
+     opacity: 0.7; 
+}
+.hamburger {
+     display: none;
+      font-size: 26px;
+       cursor: pointer;
+}
+.description {
+    color: #f3ed33;
+}
+.con {
+    color: white;
+    font-size: 1.4rem;
+}
+.icon {
+    width: 20px;
+}
